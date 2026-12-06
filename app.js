@@ -9,7 +9,7 @@ const tasks = [];
 let nextId = 1;
 
 app.get('/', (req, res) => {
-  res.send(`<h1>TaskApp v${version}</h1><p>Deployed automatically with GitHub Actions.</p>`);
+  res.send(`<h1>TaskApp v${version}</h1><p>Release 1.1.0 deployed automatically with GitHub Actions.</p>`);
 });
 
 app.get('/health', (req, res) => {

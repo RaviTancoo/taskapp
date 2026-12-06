@@ -1,6 +1,6 @@
 {
   "name": "taskapp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "ITEC 490 Week 13 Task API deployed with GitHub Actions",
   "main": "server.js",
   "scripts": {
