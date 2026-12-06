@@ -13,7 +13,7 @@ app.get('/', (req, res) => {
 });
 
 app.get('/health', (req, res) => {
-  res.json({ status: 'ok', version, uptime: Math.round(process.uptime()) });
+  res.json({ status: 'up', version, uptime: Math.round(process.uptime()) });
 });
 
 app.get('/api/tasks', (req, res) => res.json(tasks));
